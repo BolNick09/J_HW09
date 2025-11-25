@@ -1,12 +1,16 @@
 package task1;
 
-import java.util.*;
-import java.util.stream.*;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Random;
+import java.util.stream.Collectors;
 
-public class Task1 {
+public class Task1
+{
     private List<Integer> numbers;
 
-    public Task1(int count) {
+    public Task1(int count)
+    {
         this.numbers = generateRandomNumbers(count);
     }
 

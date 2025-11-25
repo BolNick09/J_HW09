@@ -1,7 +1,10 @@
 package task4;
 
-import java.util.*;
-import java.util.stream.*;
+import java.util.Arrays;
+import java.util.Calendar;
+import java.util.Comparator;
+import java.util.List;
+import java.util.stream.Collectors;
 
 public class Task4
 {
